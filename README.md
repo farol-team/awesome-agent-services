@@ -109,6 +109,7 @@ This list covers the **infrastructure layer** — services where the primary use
 | [LangSmith](https://smith.langchain.com) | Tracing, evaluation, monitoring for LangChain agents | LangChain |
 | [Arize Phoenix](https://phoenix.arize.com) | Open-source observability for LLM apps and agents | Open source |
 | [Braintrust](https://braintrust.dev) | Eval, logging, prompt management for agents | Active |
+| [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) | Gives MCP clients tools to measure an AI interaction and retrieve the associated signed evidence when issued | Active, MIT adapter |
 
 ## 🤝 Coordination & Orchestration
 
