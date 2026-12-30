@@ -119,6 +119,7 @@ This list covers the **infrastructure layer** — services where the primary use
 | [Google A2A](https://github.com/google/A2A) | Agent-to-Agent protocol by Google — discovery, task management, streaming | Google (open spec) |
 | [Anthropic MCP](https://modelcontextprotocol.io) | Model Context Protocol — standard for connecting agents to tools & data | Anthropic (open spec) |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Agent orchestration with handoffs, guardrails, tracing | OpenAI (open source) |
+| [Alook](https://alook.ai/multiplayer-ai) | Open-source (Apache-2.0) multiplayer AI team chat connecting teams, clients & local coding agents (Claude Code, Codex, OpenCode) in shared channels | Open Source (1.7k★) |
 
 ## 🚀 Orchestration Frameworks
 
